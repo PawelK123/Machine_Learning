@@ -52,7 +52,7 @@ Created as part of the **Artificial Intelligence Fundamentals** university cours
 
 ## 📂 Project Structure
 ```
-/Machine_Learning
+/Football_Standing_Predictor
 ├── Projekt_ekstraklasa_SI_ridge.py   # Main script – training and prediction
 ├── Ekstraklasa_stare_sezony.xlsx     # Historical data (training set)
 ├── sezon_2024_2025.xlsx              # 2024/2025 mid-season data (prediction input)
@@ -86,4 +86,4 @@ Project created as part of the Artificial Intelligence Fundamentals course. Data
 ---
 
 
-MIT License – free to use, modify, and learn from.
+
